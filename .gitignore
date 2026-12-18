@@ -44,3 +44,14 @@ $RECYCLE.BIN/
 Network Trash Folder
 Temporary Items
 .apdisk
+
+*.log
+*.scc
+*.pdn
+*.txt
+*.tcn
+*.rar
+*.zip
+*.7z
+*.obj
+*.jpg
